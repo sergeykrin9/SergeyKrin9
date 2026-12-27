@@ -99,3 +99,4 @@ Daily 'what I shipped' feed.
 - **2026-10-14** — The lookalike jar: how Albert raised $55M for AI that needs more than  → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7516226358264614912/)
 - **2026-12-26** — OpenAI gave 17 AI agents a chip-optimization task. They sent roughly 1 → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542544006552113152/)
 - **2026-12-26** — 861 simulated covert agent attacks. Automated checks stopped 15%. Huma → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542680670838460416/)
+- **2026-12-27** — Six AI assistants answered 198 shopping questions. They agreed on #1 o → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543043059144617984/)
