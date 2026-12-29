@@ -101,3 +101,4 @@ Daily 'what I shipped' feed.
 - **2026-12-26** — 861 simulated covert agent attacks. Automated checks stopped 15%. Huma → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542680670838460416/)
 - **2026-12-27** — Six AI assistants answered 198 shopping questions. They agreed on #1 o → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543043059144617984/)
 - **2026-12-28** — Few sentences drive me up the wall faster than "we don't list prices s → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543405443361189888/)
+- **2026-12-29** — It still surprises me how many businesses pour energy into ranking in  → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543767837828505600/)
