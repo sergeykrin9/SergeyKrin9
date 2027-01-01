@@ -104,3 +104,4 @@ Daily 'what I shipped' feed.
 - **2026-12-29** — It still surprises me how many businesses pour energy into ranking in  → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7543767837828505600/)
 - **2026-12-30** — It feels awkward selling AI search visibility when you run your own tw → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544130217909370880/)
 - **2026-12-31** — One piece of marketing advice surprises me every single December: "poi → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544492607486455810/)
+- **2027-01-01** — One expensive piece of marketing advice still makes me laugh: "buy a c → [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7544854993967828993/)
